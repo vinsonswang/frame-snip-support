@@ -89,3 +89,32 @@ a:focus-visible {
 .translation {
     margin-top: 2.6rem;
 }
+
+[data-language-list] {
+    flex: 1 1 auto;
+}
+[data-language-list] summary {
+    width: fit-content;
+    padding-block: .3rem;
+    color: var(--link);
+    cursor: pointer;
+}
+[data-language-list] nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .25rem 1.1rem;
+    padding-block: .5rem;
+}
+[data-language-list] nav a {
+    padding-block: .25rem;
+}
+[data-language-list] [aria-current="true"] {
+    font-weight: 700;
+    color: var(--text);
+}
+main article + article {
+    margin-block-start: 2rem;
+}
+main article[hidden] + article {
+    margin-block-start: 0;
+}
